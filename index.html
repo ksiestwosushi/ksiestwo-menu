@@ -316,11 +316,8 @@
        <div id="menu-list" class="flex flex-col gap-2"></div>
     </div>
 
-    <!-- QUICK CONTACT ACCESS (PHONE & INSTAGRAM) -->
-    <div class="mt-auto pt-4 pb-3 border-t border-white/10 flex flex-col gap-2.5 shrink-0">
-      <div id="menu-quick-contact-title" class="text-[11px] font-rajdhani text-white/50 tracking-[0.25em] uppercase font-semibold text-center">
-        SZYBKI KONTAKT
-      </div>
+    <!-- QUICK CONTACT ACCESS (PHONE, INSTAGRAM & MAP) -->
+    <div class="mt-auto pt-4 pb-3 border-t border-white/10 shrink-0">
       <div class="grid grid-cols-2 gap-2">
         <!-- Phone Quick Access -->
         <a href="tel:+48502525544" 
@@ -552,7 +549,6 @@
       tempura_title: {en: "TEMPURA URAMAKI (8 pcs)", pl: "URAMAKI W TEMPURZE (8 szt.)"},
       location_label: {en: "LOCATION", pl: "LOKALIZACJA"},
       contact_label: {en: "CONTACT", pl: "KONTAKT"},
-      quick_contact: {en: "QUICK CONTACT", pl: "SZYBKI KONTAKT"},
       opening_hours: {en: "OPEN: 12:00 – 22:00", pl: "OTWARTE: 12:00 – 22:00"},
       delivery_label: {en: "Delivery", pl: "Dowóz"},
       delivery_heading: {en: "DELIVERY", pl: "DOWÓZ"},
@@ -1037,8 +1033,6 @@
         document.getElementById('footer-loc').textContent = UI_TEXT.location_label[currentLang];
         document.getElementById('footer-contact').textContent = UI_TEXT.contact_label[currentLang];
         document.getElementById('footer-country').textContent = UI_TEXT.poland[currentLang];
-        const quickContactEl = document.getElementById('menu-quick-contact-title');
-        if (quickContactEl) quickContactEl.textContent = UI_TEXT.quick_contact[currentLang];
         const topBarHoursEl = document.getElementById('top-bar-hours');
         if (topBarHoursEl) topBarHoursEl.textContent = UI_TEXT.opening_hours[currentLang];
         const menuAllergensLabel = document.getElementById('menu-allergens-label');
